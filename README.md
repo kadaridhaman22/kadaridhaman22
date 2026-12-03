@@ -17,7 +17,7 @@ I enjoy building applications, working with APIs and databases, and using AI too
 - **[CareerFlow](https://github.com/kadaridhaman22/campus-placement-management)** — Student career profile and placement tracker with resume parsing, readiness scoring and skill-based job matching. Built with Java, Spring Boot and React. [Live demo](https://campus-placement-management-nam4.onrender.com/)
 - **[Tiger Fitness](https://github.com/kadaridhaman22/ai-booking-assistant)** — Gym enquiry and lead-management app with an English/Telugu chat assistant, beginner training guide and lead dashboard. [Live demo](https://kadaridhaman22.github.io/ai-booking-assistant/)
 - **[AI Prompt Rubric Evaluator](https://github.com/kadaridhaman22/ai-prompt-rubric-evaluator)** — Compare prompt versions and score model outputs against a repeatable rubric. [Live demo](https://kadaridhaman22.github.io/kadari-dhaman-portfolio/prompt-rubric-evaluator/)
-- **[Business Inventory System](https://github.com/kadaridhaman22/Business-Inventory-System)** — React and TypeScript interface for inventory, sales and dashboard workflows.
+- **[Business Inventory System](https://github.com/kadaridhaman22/Business-Inventory-System)** — React and TypeScript interface for inventory, customer and sales views.
 
 ## Learning and forked repositories
 
