@@ -1,28 +1,19 @@
-# Hi, I'm Dhaman Kadari 👋
+# Hi, I'm Kadari Dhaman
 
-Computer Science graduate focused on building a career in **software development**, with an interest in backend engineering and practical AI applications.
+Computer Science & Engineering graduate (2026, SR University, Warangal) focused on **Java backend and full-stack development** with practical experience in **LLM evaluation and prompt engineering**.
 
-- 🎓 B.Tech in Computer Science and Engineering — SR University (2026)
-- 💻 Currently rebuilding my foundations and developing projects in **Java, SQL, and backend development**
-- 🤖 Internship experience as an **LLM Prompt Engineer**, working with prompt engineering and AI evaluation
-- 🛠️ Project experience includes an **ERP Customer Management module**
-- 🌱 Currently learning: Core Java, object-oriented programming, SQL, Spring Boot, REST APIs, and Git
-- 🎯 Open to entry-level software engineering and graduate technology opportunities across India
+- **Experience:** LLM Prompt Engineer at Ethara AI (Multimango Platform) · Full-Stack ERP Solution Project
+- **Core Stack:** Java 17, Spring Boot, Spring Data JPA, SQL (H2 / PostgreSQL), REST APIs, JUnit 5, Git
+- **Portfolio:** [kadaridhaman22.github.io/kadari-dhaman-portfolio](https://kadaridhaman22.github.io/kadari-dhaman-portfolio/)
 
-## Skills & Technologies
+## Projects
 
-**Programming:** Java, Python  
-**Core concepts:** Object-oriented programming, data structures and algorithms (foundational)  
-**Databases:** SQL (learning)  
-**Backend:** Spring Boot, REST APIs (learning)  
-**Tools:** Git, GitHub
-
-> This profile is a work in progress. I’m focused on strengthening my fundamentals and publishing practical projects as I learn.
-
-## Featured Projects
-
-Projects will be added here as I build, document, and publish them.
+- **[AI Prompt Rubric Evaluator](https://github.com/kadaridhaman22/ai-prompt-rubric-evaluator)** — Java 17 + Spring Boot + H2 SQL tool for versioning prompts (`v1` vs `v2`), grading outputs against a deterministic 100-point rubric, and catching regressions. ([Live Demo](https://kadaridhaman22.github.io/kadari-dhaman-portfolio/prompt-rubric-evaluator/))
+- **[CareerFlow](https://github.com/kadaridhaman22/campus-placement-management)** — Student career readiness tracker and job matcher built with Java 17, Spring Boot, Apache Tika, React, and PostgreSQL/Flyway.
+- **[Tiger Fitness](https://github.com/kadaridhaman22/ai-booking-assistant)** — Spring Boot + H2 SQL gym reception and leads CRM with English/Telugu support and GitHub Pages demo mode. ([Live Demo](https://kadaridhaman22.github.io/ai-booking-assistant/))
 
 ## Connect
 
-- GitHub: [@kadaridhaman22](https://github.com/kadaridhaman22)
+- Portfolio: [kadaridhaman22.github.io/kadari-dhaman-portfolio](https://kadaridhaman22.github.io/kadari-dhaman-portfolio/)
+- LinkedIn: [linkedin.com/in/kadari-dhaman-7b7878313](https://www.linkedin.com/in/kadari-dhaman-7b7878313/)
+- Email: `kadaridhaman22@gmail.com`
