@@ -14,6 +14,7 @@ I enjoy building applications, working with APIs and databases, and using AI too
 
 ## Selected projects
 
+- **[AuraRank](https://github.com/kadaridhaman22/AuraRank)** — Manhwa-inspired fitness RPG for mobile, built with Expo (React Native), TypeScript and Supabase. Combines workout tracking with RPG-style progression. *(In development.)*
 - **[CareerFlow](https://github.com/kadaridhaman22/campus-placement-management)** — Student career profile and placement tracker with resume parsing, readiness scoring and skill-based job matching. Built with Java, Spring Boot and React. [Live demo](https://campus-placement-management-nam4.onrender.com/)
 - **[Tiger Fitness](https://github.com/kadaridhaman22/ai-booking-assistant)** — Gym enquiry and lead-management app with an English/Telugu chat assistant, beginner training guide and lead dashboard. [Live demo](https://kadaridhaman22.github.io/ai-booking-assistant/)
 - **[AI Prompt Rubric Evaluator](https://github.com/kadaridhaman22/ai-prompt-rubric-evaluator)** — Compare prompt versions and score model outputs against a repeatable rubric. [Live demo](https://kadaridhaman22.github.io/kadari-dhaman-portfolio/prompt-rubric-evaluator/)
